@@ -1,0 +1,17 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Build output
+out/
+target/
+build/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary
+test_directory/
